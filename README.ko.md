@@ -18,7 +18,7 @@ A2A 프로토콜 0.3 과 1.0 에이전트 사이를 점검·변환·중계하는
 Node.js 20 이상이 필요합니다(`brew install node`, 또는 https://nodejs.org). 최소 리눅스 이미지에서는 소스 빌드나 아래 프록시 예제를 따라 할 때만 `git` 과 `curl` 이 추가로 필요합니다.
 
 ```bash
-npm install -g a2a-compat     # npm 에 올라간 뒤
+npm install -g a2a-compat
 # 또는 소스에서 빌드:
 git clone https://github.com/LeeGyeongPil/a2a-compat && cd a2a-compat
 npm install && npm run build   # 이후 실행: node dist/cli/main.js <명령>

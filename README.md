@@ -18,7 +18,7 @@ Check, convert and proxy between A2A protocol 0.3 and 1.0 agents. You get a comp
 Needs Node.js 20 or newer (`brew install node`, or see https://nodejs.org). On a minimal Linux image you also need `git` and `curl` only if you build from source or follow the proxy example below.
 
 ```bash
-npm install -g a2a-compat     # once the package is on npm
+npm install -g a2a-compat
 # or build from source:
 git clone https://github.com/LeeGyeongPil/a2a-compat && cd a2a-compat
 npm install && npm run build   # then run: node dist/cli/main.js <command>
